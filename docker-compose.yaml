@@ -1,0 +1,15 @@
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    container_name: mini-rag
+    environment:
+      POSTGRES_USER: rag
+      POSTGRES_PASSWORD: rag54321
+      POSTGRES_DB: mini_rawg
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:
