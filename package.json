@@ -12,7 +12,8 @@
     "test:models": "tsx --env-file=.env src/scripts/test-models.ts",
     "ingest": "tsx --env-file=.env src/scripts/run-ingest.ts",
     "search": "tsx --env-file=.env src/scripts/search.ts",
-    "ask": "tsx --env-file=.env src/scripts/ask.ts"
+    "ask": "tsx --env-file=.env src/scripts/ask.ts",
+    "eval:retrieval": "tsx --env-file=.env src/scripts/eval-retrieval.ts"
   },
   "dependencies": {
     "@langchain/core": "^1.5.1",

@@ -3,47 +3,82 @@ import { db } from "../db/client"
 import { chunk, document } from "../db/schema"
 import { eq } from "drizzle-orm"
 import { loadPdfPages } from "./load-pdf"
-import { splitText } from "./splitter"
+import { splitPagesWithSections } from "./splitter"
 import { embedInBatches } from "./embed"
+import { createHash } from "node:crypto"
+import { readFile } from "node:fs/promises"
 
-export async function ingestFile(filePath: string) {
+export type IngestOptions = {
+    reindex?: boolean
+    title?: string
+    orgao?: string
+    ano?: number
+    editalNumero?: string
+}
+
+
+export async function ingestFile(filePath: string, options: IngestOptions = {}) {
     const filename = path.basename(filePath)
-    const title = path.parse(filename).name
+    const title = options.title ?? path.parse(filename).name
+    const contentHash = createHash("sha256").update(await readFile(filePath)).digest("hex")
 
-    //idepotencia
-    const searchDocument = await db.select({ id: document.id }).from(document).where(eq(document.filename, filename))
-    if (searchDocument.length > 0) {
-        console.log(`⏭️  pulando ${filename} (já ingerido)`);
-        return;
+    const [existing] = await db.select({ id: document.id, contentHash: document.contentHash }).from(document).where(eq(document.filename, filename))
+
+    if (existing && !options.reindex && existing.contentHash === contentHash) {
+        console.log(`⏭️ pulando ${filename} (já ingerido e idêntico)`)
+        return
     }
-    //PDF-TEXT-CHUK
+
     const pages = await loadPdfPages(filePath)
     if (pages.length === 0) {
         console.warn(`⚠️  ${filename}: nenhum texto extraído (PDF escaneado?)`)
         return
     }
 
-    const parts: { content: string, page: number }[] = []
-    for (const p of pages) {
-        for (const content of await splitText(p.text)) {
-            parts.push({ content, page: p.page })
-        }
-    }
-    console.log(`📄 ${filename}: ${parts.length} chunks`)
-    const vectors = await embedInBatches(parts.map((p) => p.content))
+    const parts = await splitPagesWithSections(pages)
+    console.log(`📄 ${filename}: ${parts.length} chunks (${existing ? "re-indexando" : "novo"})`)
+
+    const contextualTexts = parts.map((p) => {
+        const header = [title, p.sectionTitle, `p. ${p.page}`].filter(Boolean).join(" | ")
+        return `[${header}]\n${p.content}`
+    })
+
+    const vectors = await embedInBatches(contextualTexts)
 
     await db.transaction(async (tx) => {
-        const [doc] = await tx.insert(document).values({ title, filename }).returning({ id: document.id })
+        let documentId: string
 
+        if (existing) {
+            documentId = existing.id
+            await tx.update(document).set({
+                title,
+                orgao: options.orgao ?? null,
+                ano: options.ano ?? null,
+                editalNumero: options.editalNumero ?? null,
+                contentHash
+            }).where(eq(document.id, documentId))
+            await tx.delete(chunk).where(eq(chunk.documentId, documentId))
+        } else {
+            const [doc] = await tx.insert(document).values({
+                title,
+                filename,
+                orgao: options.orgao ?? null,
+                ano: options.ano ?? null,
+                editalNumero: options.editalNumero ?? null,
+                contentHash
+            }).returning({ id: document.id })
+            documentId = doc.id
+        }
         await tx.insert(chunk).values(
             parts.map((p, i) => ({
-                documentId: doc.id,
+                documentId,
                 chunkIndex: i,
                 page: p.page,
+                sectionTitle: p.sectionTitle,
                 content: p.content,
                 embedding: vectors[i]
             }))
         )
+        console.log(`✅ ${filename}: ${parts.length} chunks salvos`)
     })
-    console.log(`✅ ${filename}: ${parts.length} chunks salvos`)
 }

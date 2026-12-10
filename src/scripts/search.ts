@@ -1,4 +1,4 @@
-import { vectorSearch } from "../ai/retrieval/vector-search";
+import { hybridSearch } from "../ai/retrieval/hybrid-search";
 
 async function main() {
     const question = process.argv.slice(2).join(" ");
@@ -7,11 +7,11 @@ async function main() {
         return;
     }
 
-    const results = await vectorSearch(question);
+    const results = await hybridSearch(question);
 
     console.log(`\n🔎 "${question}"\n`);
     for (const r of results) {
-        console.log(`── ${r.title} · p. ${r.page} · #${r.chunkIndex}  (similaridade ${r.similarity.toFixed(3)})`);
+        console.log(`── ${r.title} · p. ${r.page} · #${r.chunkIndex}  (score ${r.similarity.toFixed(4)})`);
         console.log(r.content.slice(0, 300).replace(/\s+/g, " "), "...\n");
     }
 }

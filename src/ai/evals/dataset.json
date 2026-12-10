@@ -1,0 +1,202 @@
+[
+  {
+    "id": "q01",
+    "category": "semantic",
+    "question": "Quais são as etapas do concurso público e quais cargos têm prova de títulos?",
+    "answerable": true,
+    "expectedPages": [1, 17],
+    "referenceAnswer": "Analista Legislativo/Áreas e Procurador têm Prova Escrita Objetiva (eliminatória e classificatória) e Prova de Títulos (classificatória). Técnico Legislativo/Áreas tem apenas Prova Escrita Objetiva (eliminatória e classificatória)."
+  },
+  {
+    "id": "q02",
+    "category": "factual",
+    "question": "Qual é a banca organizadora do concurso e qual o regime jurídico dos aprovados?",
+    "answerable": true,
+    "expectedPages": [1],
+    "referenceAnswer": "A banca organizadora é o IDECAN e os candidatos nomeados estarão subordinados ao regime jurídico estatutário (Lei Municipal nº 301/1991)."
+  },
+  {
+    "id": "q03",
+    "category": "factual",
+    "question": "Qual é o prazo de validade do concurso e ele pode ser prorrogado?",
+    "answerable": true,
+    "expectedPages": [2],
+    "referenceAnswer": "O prazo de validade é de 2 anos a partir da publicação da homologação do resultado final, podendo ser prorrogado uma única vez por igual período."
+  },
+  {
+    "id": "q04",
+    "category": "table",
+    "question": "Quantas vagas imediatas e de cadastro de reserva existem para Analista Legislativo – Tecnologia da Informação?",
+    "answerable": true,
+    "expectedPages": [2],
+    "referenceAnswer": "São 01 vaga imediata (ampla concorrência) e 03 vagas para cadastro de reserva (02 ampla concorrência e 01 para pretos e pardos)."
+  },
+  {
+    "id": "q05",
+    "category": "factual",
+    "question": "Qual é o percentual de vagas reservadas para pessoas com deficiência (PcD)?",
+    "answerable": true,
+    "expectedPages": [3],
+    "referenceAnswer": "5% das vagas destinadas ao cargo/área e das que vierem a ser criadas durante a validade do concurso (limitado a 20% em caso de arredondamento)."
+  },
+  {
+    "id": "q06",
+    "category": "factual",
+    "question": "Qual é o percentual de cotas reservadas para candidatos pretos e pardos, indígenas e quilombolas?",
+    "answerable": true,
+    "expectedPages": [6, 7],
+    "referenceAnswer": "30% do total de vagas, divididos em 25% para pretos e pardos, 3% para indígenas e 2% para quilombolas."
+  },
+  {
+    "id": "q07",
+    "category": "factual",
+    "question": "Qual é o valor da taxa de inscrição para os cargos de nível médio e de nível superior?",
+    "answerable": true,
+    "expectedPages": [12],
+    "referenceAnswer": "Nível Médio: R$ 120,00; Nível Superior: R$ 140,00."
+  },
+  {
+    "id": "q08",
+    "category": "semantic",
+    "question": "Quem tem direito à isenção total da taxa de inscrição?",
+    "answerable": true,
+    "expectedPages": [14],
+    "referenceAnswer": "Candidatos inscritos no CadÚnico membros de família de baixa renda (Decretos nº 6.593/2008 e nº 11.016/2022) e doadores de medula óssea em entidades reconhecidas pelo Ministério da Saúde (Lei nº 13.656/2018)."
+  },
+  {
+    "id": "q09",
+    "category": "lexical",
+    "question": "Para que serve a Lei nº 13.656/2018 mencionada no edital?",
+    "answerable": true,
+    "expectedPages": [14],
+    "referenceAnswer": "Ampara a isenção total da taxa de inscrição para candidatos doadores de medula óssea em entidades reconhecidas pelo Ministério da Saúde."
+  },
+  {
+    "id": "q10",
+    "category": "factual",
+    "question": "Qual é o prazo de validade do laudo médico para solicitar atendimento especializado e existe exceção?",
+    "answerable": true,
+    "expectedPages": [15],
+    "referenceAnswer": "O laudo deve ter sido emitido nos 36 meses anteriores ao último dia de inscrição. Para candidatos com Transtorno do Espectro Autista ou deficiência permanente irreversível, o laudo tem validade indeterminada."
+  },
+  {
+    "id": "q11",
+    "category": "table",
+    "question": "Qual é o turno, a duração e o horário de abertura e fechamento dos portões das provas objetivas?",
+    "answerable": true,
+    "expectedPages": [18],
+    "referenceAnswer": "Duração de 4 horas. Manhã (Técnico Legislativo e Procurador): portões abrem às 07h00, fecham às 08h00, prova das 08h00 às 12h00. Tarde (Analista Legislativo): portões abrem às 13h00, fecham às 14h00, prova das 14h00 às 18h00."
+  },
+  {
+    "id": "q12",
+    "category": "factual",
+    "question": "Quais são os critérios mínimos de pontuação para ser aprovado na prova objetiva?",
+    "answerable": true,
+    "expectedPages": [19],
+    "referenceAnswer": "Obter cumulativamente: no mínimo 50% do total de pontos da prova objetiva, no mínimo 1,00 ponto em cada disciplina de Conhecimentos Gerais e no mínimo 2,00 pontos em cada disciplina de Conhecimentos Específicos."
+  },
+  {
+    "id": "q13",
+    "category": "lexical",
+    "question": "O que acontece segundo o subitem 11.7.2.1 se o candidato não identificar o tipo de caderno de prova na folha de respostas?",
+    "answerable": true,
+    "expectedPages": [20],
+    "referenceAnswer": "A não identificação do tipo de caderno de prova na folha de respostas acarretará nota final igual a 0,00 (zero), sem possibilidade de reversão por recurso."
+  },
+  {
+    "id": "q14",
+    "category": "factual",
+    "question": "Qual caneta devo levar no dia da prova e CNH vencida é aceita como documento de identidade?",
+    "answerable": true,
+    "expectedPages": [21],
+    "referenceAnswer": "Caneta esferográfica de tinta azul ou preta, fabricada em material transparente e de ponta grossa. Sim, a CNH com foto é aceita mesmo vencida."
+  },
+  {
+    "id": "q15",
+    "category": "table",
+    "question": "Quanto valem os títulos de Doutorado, Mestrado e Especialização na prova de títulos para Analista Legislativo?",
+    "answerable": true,
+    "expectedPages": [27],
+    "referenceAnswer": "Doutorado: 2,50 pontos (máx. 2,50); Mestrado: 1,50 ponto (máx. 1,50); Especialização lato sensu (mín. 360h): 0,50 ponto por título (máx. 1,00). A pontuação máxima total da prova de títulos é 10,00 pontos."
+  },
+  {
+    "id": "q16",
+    "category": "factual",
+    "question": "Qual é a ordem dos critérios de desempate na nota final do concurso?",
+    "answerable": true,
+    "expectedPages": [31],
+    "referenceAnswer": "1) Idade igual ou superior a 60 anos; 2) maior pontuação em Conhecimentos Específicos; 3) Língua Portuguesa; 4) Legislação e Ética; 5) Noções de Informática (quando houver); 6) Raciocínio Lógico-Matemático (quando houver); 7) maior idade; 8) exercício da função de jurado."
+  },
+  {
+    "id": "q17",
+    "category": "factual",
+    "question": "Qual é o prazo para interpor recurso contra as publicações do concurso?",
+    "answerable": true,
+    "expectedPages": [31],
+    "referenceAnswer": "02 (dois) dias úteis a contar do primeiro dia subsequente à respectiva publicação."
+  },
+  {
+    "id": "q18",
+    "category": "table",
+    "question": "Qual é o vencimento básico e a escolaridade exigida para Analista Legislativo – Tecnologia da Informação?",
+    "answerable": true,
+    "expectedPages": [37],
+    "referenceAnswer": "Vencimento básico de R$ 4.553,94 e diploma de graduação em Tecnologia da Informação reconhecido pelo MEC."
+  },
+  {
+    "id": "q19",
+    "category": "table",
+    "question": "Qual é o vencimento básico, a carga horária semanal e os requisitos do cargo de Procurador?",
+    "answerable": true,
+    "expectedPages": [38],
+    "referenceAnswer": "Vencimento básico de R$ 8.561,42, carga horária de 30h semanais, graduação em Direito reconhecida pelo MEC e registro regular na OAB."
+  },
+  {
+    "id": "q20",
+    "category": "lexical",
+    "question": "Quais linguagens de programação e normas de segurança da informação estão no conteúdo programático de Analista de TI?",
+    "answerable": true,
+    "expectedPages": [42],
+    "referenceAnswer": "Linguagens: Python, JavaScript e Java (além de HTML5, CSS3, SQL). Segurança: ABNT NBR ISO/IEC 27001 e 27002, OWASP Top 10, LGPD (Lei nº 13.709/2018), criptografia, MFA, hardening, backup/restore e resposta a incidentes."
+  },
+  {
+    "id": "q21",
+    "category": "table",
+    "question": "Qual é a data prevista para a realização das provas objetivas e para o resultado final do concurso?",
+    "answerable": true,
+    "expectedPages": [48],
+    "referenceAnswer": "Realização das provas objetivas em 17/01/2027 e resultado final do concurso em 23/04/2027."
+  },
+  {
+    "id": "q22",
+    "category": "unanswerable",
+    "question": "Qual é o valor do auxílio-alimentação pago aos servidores da Câmara Municipal de Petrolina?",
+    "answerable": false,
+    "expectedPages": [],
+    "referenceAnswer": "Não encontrei essa informação no edital."
+  },
+  {
+    "id": "q23",
+    "category": "unanswerable",
+    "question": "Os cargos deste concurso permitem regime de teletrabalho ou home office?",
+    "answerable": false,
+    "expectedPages": [],
+    "referenceAnswer": "Não encontrei essa informação no edital."
+  },
+  {
+    "id": "q24",
+    "category": "unanswerable",
+    "question": "Qual é a idade máxima permitida para se inscrever no concurso?",
+    "answerable": false,
+    "expectedPages": [],
+    "referenceAnswer": "Não encontrei essa informação no edital."
+  },
+  {
+    "id": "q25",
+    "category": "unanswerable",
+    "question": "A Câmara Municipal de Petrolina oferece plano de saúde ou vale-transporte aos aprovados?",
+    "answerable": false,
+    "expectedPages": [],
+    "referenceAnswer": "Não encontrei essa informação no edital."
+  }
+]

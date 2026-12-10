@@ -1,6 +1,7 @@
 import { HumanMessage, SystemMessage } from "@langchain/core/messages";
 import { chatModel } from "../models";
-import { vectorSearch, type SearchResult } from "../retrieval/vector-search";
+import type { SearchResult } from "../retrieval/vector-search";
+import { hybridSearch } from "../retrieval/hybrid-search";
 
 const SYSTEM_PROMPT = `Você responde perguntas sobre editais de concurso público.
 
@@ -20,7 +21,7 @@ function buildContext(results: SearchResult[]): string {
 }
 
 export async function answerQuestion(question: string, k = 5): Promise<RagAnswer> {
-    const sources = await vectorSearch(question, k)
+    const sources = await hybridSearch(question, k)
 
     if (sources.length === 0) {
         return { answer: "Nenhum documento foi ingerido ainda. Rode npm run ingest.", sources }
