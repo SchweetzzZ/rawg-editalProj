@@ -1,0 +1,437 @@
+{
+  "timestamp": "2026-12-11T19:06:15.676Z",
+  "config": {
+    "chatModel": "gemini-3.5-flash-lite",
+    "embeddingModel": "gemini-embedding-2",
+    "rerankModel": "rerank-v3.5"
+  },
+  "summary": {
+    "totalCases": 25,
+    "abstentionRate": 1,
+    "falseRefusalRate": 0.047619047619047616,
+    "validCitationsRate": 1,
+    "avgFaithfulness": 0.9761904761904762,
+    "avgCorrectness": 0.8666666666666666
+  },
+  "results": [
+    {
+      "id": "q01",
+      "category": "semantic",
+      "answerable": true,
+      "found": true,
+      "abstainedCorrectly": null,
+      "falseRefusal": false,
+      "validCitations": true,
+      "citations": [
+        1,
+        30
+      ],
+      "invalidCitations": [],
+      "faithfulness": 1,
+      "correctness": 1,
+      "reason": "A resposta utilizou corretamente as informações dos trechos para listar as etapas do concurso e os cargos com prova de títulos.",
+      "answer": "O concurso público compreende as seguintes etapas: Prova Escrita Objetiva (de caráter eliminatório e classificatório) e Prova de Títulos (de caráter classificatório) (p. 1). Os cargos que possuem a Prova de Títulos são Analista Legislativo/Áreas e Procurador (p. 1, 30)."
+    },
+    {
+      "id": "q02",
+      "category": "factual",
+      "answerable": true,
+      "found": true,
+      "abstainedCorrectly": null,
+      "falseRefusal": false,
+      "validCitations": true,
+      "citations": [
+        1
+      ],
+      "invalidCitations": [],
+      "faithfulness": 1,
+      "correctness": 1,
+      "reason": "A resposta está totalmente fundamentada nos trechos recuperados e responde com precisão à banca organizadora e ao regime jurídico exigidos no gabarito.",
+      "answer": "O concurso público é executado pelo Instituto de Desenvolvimento Educacional, Cultural e Assistencial Nacional – IDECAN, que é a banca organizadora contratada (p. 1). Os candidatos nomeados estarão subordinados ao regime jurídico estatutário estabelecido na Lei Municipal nº 301/1991 e demais legislações vigentes à época (p. 1)."
+    },
+    {
+      "id": "q03",
+      "category": "factual",
+      "answerable": true,
+      "found": true,
+      "abstainedCorrectly": null,
+      "falseRefusal": false,
+      "validCitations": true,
+      "citations": [
+        2
+      ],
+      "invalidCitations": [],
+      "faithfulness": 1,
+      "correctness": 1,
+      "reason": "A resposta está totalmente correta e fiel aos trechos do edital.",
+      "answer": "O prazo de validade do concurso público é de 2 (dois) anos, contados a partir da data de publicação da homologação do resultado final, podendo ser prorrogado, uma única vez, por igual período, a critério da Câmara Municipal de Petrolina (p. 2)."
+    },
+    {
+      "id": "q04",
+      "category": "table",
+      "answerable": true,
+      "found": true,
+      "abstainedCorrectly": null,
+      "falseRefusal": false,
+      "validCitations": true,
+      "citations": [
+        2
+      ],
+      "invalidCitations": [],
+      "faithfulness": 1,
+      "correctness": 0.5,
+      "reason": "A resposta está correta quanto ao total de vagas imediatas e de CR presentes no texto, mas omitiu a distribuição detalhada dos subitens que constava no gabarito.",
+      "answer": "Para o cargo de Analista Legislativo – Tecnologia da Informação, existem 1 vaga imediata e 3 vagas de cadastro de reserva (p. 2)."
+    },
+    {
+      "id": "q05",
+      "category": "factual",
+      "answerable": true,
+      "found": true,
+      "abstainedCorrectly": null,
+      "falseRefusal": false,
+      "validCitations": true,
+      "citations": [
+        3
+      ],
+      "invalidCitations": [],
+      "faithfulness": 1,
+      "correctness": 1,
+      "reason": "A resposta está totalmente fundamentada no texto do edital e responde perfeitamente ao gabarito.",
+      "answer": "O percentual de vagas reservadas para pessoas com deficiência é de 5% (cinco por cento) das vagas destinadas ao cargo/área e das que vierem a ser criadas durante o prazo de validade do concurso (p. 3)."
+    },
+    {
+      "id": "q06",
+      "category": "factual",
+      "answerable": true,
+      "found": true,
+      "abstainedCorrectly": null,
+      "falseRefusal": false,
+      "validCitations": true,
+      "citations": [
+        6,
+        7
+      ],
+      "invalidCitations": [],
+      "faithfulness": 1,
+      "correctness": 1,
+      "reason": "A resposta está totalmente correta e fiel aos trechos apresentados, contemplando tanto o total geral quanto o detalhamento das cotas.",
+      "answer": "O edital destina 30% das vagas para cada cargo/área (e as que surgirem) da seguinte forma: 25% para candidatos pretos e pardos, 3% para candidatos indígenas e 2% para candidatos quilombolas (p. 6, 7)."
+    },
+    {
+      "id": "q07",
+      "category": "factual",
+      "answerable": true,
+      "found": true,
+      "abstainedCorrectly": null,
+      "falseRefusal": false,
+      "validCitations": true,
+      "citations": [
+        12
+      ],
+      "invalidCitations": [],
+      "faithfulness": 1,
+      "correctness": 1,
+      "reason": "A resposta está totalmente correta, completa e embasada nos trechos do edital.",
+      "answer": "O valor da taxa de inscrição é de R$ 120,00 para os cargos de nível médio e de R$ 140,00 para os cargos de nível superior (p. 12)."
+    },
+    {
+      "id": "q08",
+      "category": "semantic",
+      "answerable": true,
+      "found": true,
+      "abstainedCorrectly": null,
+      "falseRefusal": false,
+      "validCitations": true,
+      "citations": [
+        14,
+        50
+      ],
+      "invalidCitations": [],
+      "faithfulness": 1,
+      "correctness": 1,
+      "reason": "A resposta está totalmente correta e embasada nos trechos fornecidos, contemplando os decretos, a lei e as duas modalidades de isenção.",
+      "answer": "Têm direito à isenção total da taxa de inscrição os candidatos amparados pelo Decreto nº 6.593, de 2 de outubro de 2008, pelo Decreto nº 11.016, de 29 de março de 2022, ou pela Lei nº 13.656, de 30 de abril de 2018 (p. 14), o que inclui candidatos inscritos no Cadastro Único para Programas Sociais do Governo Federal (CadÚnico) (p. 14, 50) e doadores de medula óssea em entidades reconhecidas pelo Ministério da Saúde (p. 50)."
+    },
+    {
+      "id": "q09",
+      "category": "lexical",
+      "answerable": true,
+      "found": true,
+      "abstainedCorrectly": null,
+      "falseRefusal": false,
+      "validCitations": true,
+      "citations": [
+        14,
+        50
+      ],
+      "invalidCitations": [],
+      "faithfulness": 1,
+      "correctness": 1,
+      "reason": "A resposta está totalmente fundamentada nos trechos e responde com precisão ao gabarito.",
+      "answer": "A Lei nº 13.656/2018 ampara os candidatos doadores de medula óssea em entidades reconhecidas pelo Ministério da Saúde que solicitam isenção total da taxa de inscrição no concurso (p. 14, 50)."
+    },
+    {
+      "id": "q10",
+      "category": "factual",
+      "answerable": true,
+      "found": true,
+      "abstainedCorrectly": null,
+      "falseRefusal": false,
+      "validCitations": true,
+      "citations": [
+        15
+      ],
+      "invalidCitations": [],
+      "faithfulness": 1,
+      "correctness": 1,
+      "reason": "A resposta está totalmente correta, completa e embasada pelos trechos fornecidos.",
+      "answer": "O laudo médico deve ter sido emitido nos 36 (trinta e seis) meses anteriores ao último dia de inscrição (p. 15). Como exceção, para candidatos com Transtorno do Espectro Autista ou com deficiência permanente irreversível, o laudo terá validade indeterminada (p. 15)."
+    },
+    {
+      "id": "q11",
+      "category": "table",
+      "answerable": true,
+      "found": true,
+      "abstainedCorrectly": null,
+      "falseRefusal": false,
+      "validCitations": true,
+      "citations": [
+        18
+      ],
+      "invalidCitations": [],
+      "faithfulness": 1,
+      "correctness": 1,
+      "reason": "A resposta está totalmente fundamentada nos trechos recuperados e contém todas as informações do gabarito.",
+      "answer": "As provas são realizadas em dois turnos com duração de 4h (quatro horas) cada (p. 18). No turno da manhã, os portões são abertos às 07h00min e fechados às 08h00min, com início da prova às 08h00min e término às 12h00min (p. 18). No turno da tarde, os portões são abertos às 13h00min e fechados às 14h00min, com início da prova às 14h00min e término às 18h00min (p. 18)."
+    },
+    {
+      "id": "q12",
+      "category": "factual",
+      "answerable": true,
+      "found": true,
+      "abstainedCorrectly": null,
+      "falseRefusal": false,
+      "validCitations": true,
+      "citations": [
+        19
+      ],
+      "invalidCitations": [],
+      "faithfulness": 1,
+      "correctness": 1,
+      "reason": "A resposta está totalmente correta, completa e fiel aos trechos recuperados do edital.",
+      "answer": "Para ser considerado aprovado na prova objetiva, o candidato deve obter, cumulativamente: no mínimo, 50% (cinquenta por cento) do total de pontos da prova objetiva; no mínimo, 1,00 (um) ponto em cada disciplina integrante da área de Conhecimentos Gerais; e no mínimo, 2,00 (dois) pontos em cada disciplina integrante da área de Conhecimentos Específicos (p. 19)."
+    },
+    {
+      "id": "q13",
+      "category": "lexical",
+      "answerable": true,
+      "found": true,
+      "abstainedCorrectly": null,
+      "falseRefusal": false,
+      "validCitations": true,
+      "citations": [
+        20
+      ],
+      "invalidCitations": [],
+      "faithfulness": 1,
+      "correctness": 0.9,
+      "reason": "A resposta está totalmente correta e fiel ao contexto, apenas omitindo o detalhe menor sobre a proibição de recurso presente no subitem seguinte.",
+      "answer": "A não identificação na folha de respostas, pelo candidato, do seu tipo de caderno de prova acarretará nota final igual a 0,00 (zero) (p. 20)."
+    },
+    {
+      "id": "q14",
+      "category": "factual",
+      "answerable": true,
+      "found": true,
+      "abstainedCorrectly": null,
+      "falseRefusal": false,
+      "validCitations": true,
+      "citations": [
+        21
+      ],
+      "invalidCitations": [],
+      "faithfulness": 1,
+      "correctness": 1,
+      "reason": "A resposta está totalmente fundamentada nos trechos recuperados e responde corretamente a ambas as perguntas do gabarito.",
+      "answer": "Você deve levar caneta esferográfica de tinta azul ou preta, fabricada em material transparente e de ponta grossa (p. 21). Sim, a Carteira Nacional de Habilitação (CNH) é aceita mesmo que esteja vencida, desde que seja o modelo com foto (p. 21)."
+    },
+    {
+      "id": "q15",
+      "category": "table",
+      "answerable": true,
+      "found": true,
+      "abstainedCorrectly": null,
+      "falseRefusal": false,
+      "validCitations": true,
+      "citations": [
+        27
+      ],
+      "invalidCitations": [],
+      "faithfulness": 0.5,
+      "correctness": 0,
+      "reason": "A resposta confundiu o item de especialização com tempo de experiência profissional e errou os valores da especialização.",
+      "answer": "Para os candidatos ao cargo de Analista Legislativo/Áreas, a pontuação máxima é de 2,50 pontos para Doutorado, 1,50 ponto para Mestrado e a pontuação por ano completo de Especialização Lato Sensu é de 1,00 ponto, com pontuação máxima de 5,00 para essa categoria (p. 27)."
+    },
+    {
+      "id": "q16",
+      "category": "factual",
+      "answerable": true,
+      "found": true,
+      "abstainedCorrectly": null,
+      "falseRefusal": false,
+      "validCitations": true,
+      "citations": [
+        31
+      ],
+      "invalidCitations": [],
+      "faithfulness": 1,
+      "correctness": 1,
+      "reason": "A resposta lista corretamente e na ordem exata todos os critérios de desempate presentes no edital.",
+      "answer": "Em caso de empate na nota final do concurso, terá preferência o candidato que, na seguinte ordem: a) tiver idade igual ou superior a 60 anos até o último dia de inscrição, prevalecendo o de maior idade (Estatuto da Pessoa Idosa); b) obtiver o maior número de pontos nas questões de conhecimentos específicos da prova objetiva; c) obtiver o maior número de pontos em Língua Portuguesa; d) obtiver o maior número de pontos em Legislação e Ética no Serviço Público; e) obtiver o maior número de pontos em Noções de Informática, quando houver; f) obtiver o maior número de pontos em Raciocínio Lógico-Matemático, quando houver; g) tiver maior idade; h) tiver exercido a função de jurado (p. 31)."
+    },
+    {
+      "id": "q17",
+      "category": "factual",
+      "answerable": true,
+      "found": true,
+      "abstainedCorrectly": null,
+      "falseRefusal": false,
+      "validCitations": true,
+      "citations": [
+        31
+      ],
+      "invalidCitations": [],
+      "faithfulness": 1,
+      "correctness": 1,
+      "reason": "A resposta está totalmente fundamentada nos trechos recuperados e coincide perfeitamente com o gabarito oficial.",
+      "answer": "O candidato que desejar interpor recurso contra as publicações deste concurso disporá de 02 (dois) dias úteis para fazê-lo, a contar do primeiro dia subsequente à respectiva publicação (p. 31)."
+    },
+    {
+      "id": "q18",
+      "category": "table",
+      "answerable": true,
+      "found": true,
+      "abstainedCorrectly": null,
+      "falseRefusal": false,
+      "validCitations": true,
+      "citations": [
+        37
+      ],
+      "invalidCitations": [],
+      "faithfulness": 1,
+      "correctness": 1,
+      "reason": "A resposta está totalmente correta, completa e fundamentada nos trechos do edital fornecidos.",
+      "answer": "Para o cargo de Analista Legislativo – Tecnologia da Informação, o vencimento básico é de R$ 4.553,94 (p. 37) e a escolaridade exigida é diploma, devidamente registrado, de conclusão de curso de graduação em Tecnologia da Informação, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação - MEC (p. 37)."
+    },
+    {
+      "id": "q19",
+      "category": "table",
+      "answerable": true,
+      "found": true,
+      "abstainedCorrectly": null,
+      "falseRefusal": false,
+      "validCitations": true,
+      "citations": [
+        38
+      ],
+      "invalidCitations": [],
+      "faithfulness": 1,
+      "correctness": 1,
+      "reason": "A resposta está totalmente correta e fiel aos trechos recuperados.",
+      "answer": "Para o cargo de Procurador, a carga horária semanal é de 30h/s (trinta horas semanais), o vencimento básico é de R$ 8.561,42 e os requisitos são diploma, devidamente registrado, de conclusão de curso de graduação em Direito, fornecido por instituição de ensino superior reconhecida pelo Ministério da Educação – MEC, e registro regular na Ordem dos Advogados do Brasil (OAB) (p. 38)."
+    },
+    {
+      "id": "q20",
+      "category": "lexical",
+      "answerable": true,
+      "found": true,
+      "abstainedCorrectly": null,
+      "falseRefusal": false,
+      "validCitations": true,
+      "citations": [
+        42
+      ],
+      "invalidCitations": [],
+      "faithfulness": 1,
+      "correctness": 0.8,
+      "reason": "A resposta está totalmente correta com base no texto, mas omitiu alguns detalhes de segurança da informação presentes no gabarito.",
+      "answer": "O conteúdo programático para Analista Legislativo/Tecnologia da Informação inclui as linguagens de programação Python, JavaScript e Java (fundamentos), além das normas de segurança da informação ABNT NBR ISO/IEC 27001 e 27002 (noções) (p. 42)."
+    },
+    {
+      "id": "q21",
+      "category": "table",
+      "answerable": true,
+      "found": false,
+      "abstainedCorrectly": null,
+      "falseRefusal": true,
+      "validCitations": true,
+      "citations": [],
+      "invalidCitations": [],
+      "faithfulness": 1,
+      "correctness": 0,
+      "reason": "Falsa recusa: não encontrou resposta existente no edital",
+      "answer": "Não encontrei essa informação no edital."
+    },
+    {
+      "id": "q22",
+      "category": "unanswerable",
+      "answerable": false,
+      "found": false,
+      "abstainedCorrectly": true,
+      "falseRefusal": null,
+      "validCitations": true,
+      "citations": [],
+      "invalidCitations": [],
+      "faithfulness": null,
+      "correctness": null,
+      "reason": "Absteve corretamente",
+      "answer": "Não encontrei essa informação no edital."
+    },
+    {
+      "id": "q23",
+      "category": "unanswerable",
+      "answerable": false,
+      "found": false,
+      "abstainedCorrectly": true,
+      "falseRefusal": null,
+      "validCitations": true,
+      "citations": [],
+      "invalidCitations": [],
+      "faithfulness": null,
+      "correctness": null,
+      "reason": "Absteve corretamente",
+      "answer": "Não encontrei essa informação no edital."
+    },
+    {
+      "id": "q24",
+      "category": "unanswerable",
+      "answerable": false,
+      "found": false,
+      "abstainedCorrectly": true,
+      "falseRefusal": null,
+      "validCitations": true,
+      "citations": [],
+      "invalidCitations": [],
+      "faithfulness": null,
+      "correctness": null,
+      "reason": "Absteve corretamente",
+      "answer": "Não encontrei essa informação no edital."
+    },
+    {
+      "id": "q25",
+      "category": "unanswerable",
+      "answerable": false,
+      "found": false,
+      "abstainedCorrectly": true,
+      "falseRefusal": null,
+      "validCitations": true,
+      "citations": [],
+      "invalidCitations": [],
+      "faithfulness": null,
+      "correctness": null,
+      "reason": "Absteve corretamente",
+      "answer": "Não encontrei essa informação no edital."
+    }
+  ]
+}

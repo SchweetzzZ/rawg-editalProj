@@ -1,4 +1,4 @@
-import { hybridSearch } from "../ai/retrieval/hybrid-search";
+import { retrieveWithRerank } from "../ai/retrieval/rerank";
 
 async function main() {
     const question = process.argv.slice(2).join(" ");
@@ -7,7 +7,7 @@ async function main() {
         return;
     }
 
-    const results = await hybridSearch(question);
+    const results = await retrieveWithRerank(question);
 
     console.log(`\n🔎 "${question}"\n`);
     for (const r of results) {

@@ -1,13 +1,6 @@
-import { z } from "zod";
+import { envSchema, type EnvDto } from "../schemas/env.schema";
 
-const schema = z.object({
-    AI_DATABASE_URL: z.string().min(1),
-    GEMINI_API_KEY: z.string().min(1),
-    AI_CHAT_MODEL: z.string().min(1),
-    AI_EMBEDDING_MODEL: z.string().min(1),
-});
-
-const parsed = schema.safeParse(process.env);
+const parsed = envSchema.safeParse(process.env);
 
 if (!parsed.success) {
     console.error("❌ .env inválido:");
@@ -17,4 +10,4 @@ if (!parsed.success) {
     process.exit(1);
 }
 
-export const env = parsed.data;
+export const env: EnvDto = parsed.data;
